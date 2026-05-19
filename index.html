@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Tourism | Explore Incredible India</title>
+    <meta name="description" content="Discover the beauty of India with our premium tourism packages.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="logo">
+            <a href="index.html">India<span>Tours</span></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <div id="auth-container">
+                <button id="login-btn" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.9rem;">Login</button>
+            </div>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">🌙</button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <h1 id="typing-text"></h1>
+            <p>Experience the rich heritage, vibrant culture, and breathtaking landscapes of India.</p>
+            <a href="destinations.html" class="btn btn-primary glass-btn">Start Exploring</a>
+        </div>
+    </section>
+
+    <!-- Seasonal Recommender Section -->
+    <section id="recommender" class="section">
+        <div class="container">
+            <h2 class="section-title">Smart Trip Suggester</h2>
+            <div class="recommender-container glass-panel">
+                <div class="recommender-header">
+                    <h3>Where to go right now?</h3>
+                    <p>Select a month to get seasonal travel recommendations tailored for you.</p>
+                </div>
+                <div class="recommender-controls">
+                    <select id="month-select" class="form-control">
+                        <option value="" disabled selected>Select a Month</option>
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="3">March</option>
+                        <option value="4">April</option>
+                        <option value="5">May</option>
+                        <option value="6">June</option>
+                        <option value="7">July</option>
+                        <option value="8">August</option>
+                        <option value="9">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>
+                    </select>
+                    <button id="get-recommendation-btn" class="btn btn-primary">Suggest Destinations</button>
+                </div>
+                <div id="recommender-results" class="recommender-results hidden">
+                    <!-- Results injected via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Weather Widget -->
+    <section id="weather" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Live Weather Updates</h2>
+            <div class="weather-grid" id="weather-grid">
+                <!-- Weather cards injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">What Our Travelers Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">JD</div>
+                        <div class="reviewer-info">
+                            <h4>John Doe</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">An absolutely unforgettable experience! The tour was perfectly organized, and the guides were incredibly knowledgeable about India's rich history.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">AS</div>
+                        <div class="reviewer-info">
+                            <h4>Anita Sharma</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Booking through India Tours was the best decision. The accommodations were top-notch and the whole trip was seamless from start to finish.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">MR</div>
+                        <div class="reviewer-info">
+                            <h4>Michael Ross</h4>
+                            <div class="stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">A truly magical journey. The cultural immersion and the breathtaking views of the Himalayas were exactly what I was looking for. Highly recommend!</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">PP</div>
+                        <div class="reviewer-info">
+                            <h4>Priya Patel</h4>
+                            <div class="stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Great experience overall. The Kerala backwaters tour was beautiful, though the house boat could have had slightly better food. Would still recommend!</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">RD</div>
+                        <div class="reviewer-info">
+                            <h4>Rahul Desai</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Absolutely incredible. The golden triangle tour covered everything we wanted to see and the guide was extremely knowledgeable.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">SG</div>
+                        <div class="reviewer-info">
+                            <h4>Sneha Gupta</h4>
+                            <div class="stars">⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">The destinations were nice, but the bus ride was quite long and exhausting. Accommodations were decent but not spectacular.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">AK</div>
+                        <div class="reviewer-info">
+                            <h4>Amit Kumar</h4>
+                            <div class="stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Loved the trekking experience in Himachal. Everything was well coordinated, just missed out on one local site due to time constraints.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">EM</div>
+                        <div class="reviewer-info">
+                            <h4>Emma Miller</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">India Tours made my first visit to India magical. The Taj Mahal at sunrise was breathtaking and the arrangements were flawless.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">VM</div>
+                        <div class="reviewer-info">
+                            <h4>Vikram Malhotra</h4>
+                            <div class="stars">⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">The itinerary was a bit rushed. We saw a lot of places but didn't get enough time to truly relax and soak in the culture.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">NV</div>
+                        <div class="reviewer-info">
+                            <h4>Neha Verma</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Fantastic service! The Rajasthan heritage tour made me feel like royalty. Beautiful palaces and great hospitality.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">AJ</div>
+                        <div class="reviewer-info">
+                            <h4>Akash Jain</h4>
+                            <div class="stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Very well organized trip to Goa. Loved the beach resorts. The local transport provided could have been a bit more comfortable though.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">PR</div>
+                        <div class="reviewer-info">
+                            <h4>Pooja Reddy</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Our South India temple tour was deeply spiritual and beautifully managed. The guides were patient and very helpful.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">LW</div>
+                        <div class="reviewer-info">
+                            <h4>Lucas Wright</h4>
+                            <div class="stars">⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Beautiful country, but the summer heat during our tour was unbearable. I wish they had recommended a better season for this specific region.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">AM</div>
+                        <div class="reviewer-info">
+                            <h4>Aarti Mishra</h4>
+                            <div class="stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Varanasi was overwhelming in the best way possible. The sunset boat ride was a highlight. A very memorable trip.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">SD</div>
+                        <div class="reviewer-info">
+                            <h4>Sanjay Das</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">The North East tour was a hidden gem! Pristine nature, excellent local food, and India Tours handled all the permits smoothly.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">MC</div>
+                        <div class="reviewer-info">
+                            <h4>Meera Chatterjee</h4>
+                            <div class="stars">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">Darjeeling and Sikkim were beautiful. The tea garden visits were lovely. Some of the mountain roads were bumpy, but that's expected.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">TS</div>
+                        <div class="reviewer-info">
+                            <h4>Tariq Sheikh</h4>
+                            <div class="stars">⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">The wildlife safari in Ranthambore was okay, but we didn't spot any tigers. The lodge was nice, but the main attraction was missing.</p>
+                </div>
+                <div class="review-card glass-panel">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">KS</div>
+                        <div class="reviewer-info">
+                            <h4>Kavita Singh</h4>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-text">An incredibly well-curated tour of the Ajanta and Ellora caves. The historical insights provided by our guide were outstanding!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top: 0;">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>India<span>Tours</span></h2>
+                    <p>Your gateway to incredible experiences.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://facebook.com/indiatourismofficial" target="_blank" aria-label="Facebook"><svg width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.312h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg></a>
+                    <a href="https://twitter.com/indiatourism" target="_blank" aria-label="Twitter"><svg width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg></a>
+                    <a href="https://instagram.com/indiatourism_explore" target="_blank" aria-label="Instagram"><svg width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> India Tours. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
